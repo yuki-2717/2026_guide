@@ -45,11 +45,8 @@ header::before {
   left: 10px;
   width: 30px;
   height: 100%;
-
   background: radial-gradient(circle, #ffffff 8px, transparent 9px) center 20px / 30px 60px repeat-y;
 }
-
-/* タイトル */
 
 .title {
   position: absolute;
@@ -66,31 +63,24 @@ header::before {
 
 .circle-right-img {
   position: absolute;
-
   width: 45vw;
   height: auto;
-
   top: -2vw;
   right: -2vw;
-
   z-index: 2;
   /* 円より前 */
 }
 
 .circle-left-img {
   position: absolute;
-
   width: 28vw;
   height: auto;
-
   left: -2vw;
   top: 30vh;
-
   z-index: 2;
-  /* 円より前 */
 }
 
-/* 右の円 */
+
 
 .circle-right {
   position: absolute;
@@ -103,7 +93,7 @@ header::before {
   z-index: 1;
 }
 
-/* 左の円 */
+
 
 .circle-left {
   position: absolute;
@@ -116,7 +106,9 @@ header::before {
   z-index: 1;
 }
 
-/*やるべきこと*/
+.infofo {
+  text-align: center;
+}
 
 .info-section {
   display: flex;
@@ -151,23 +143,18 @@ header::before {
 
 .toggle-btn {
   margin-top: 10px;
-
   background: none;
   border: none;
-
   font-size: 30px;
   cursor: pointer;
 }
 
 .detail {
   display: none;
-
   margin-top: 15px;
   padding: 15px;
-
   background: #fff;
   border-radius: 15px;
-
   text-align: left;
   line-height: 1.8;
 
@@ -216,13 +203,10 @@ header::before {
   line-height: 2.2;
 }
 
-/* 画像の代わり */
 
 .prepare-image {
   flex: 1;
   min-width: 0;
-  /* ← これが重要！ */
-
   height: 420px;
   background: #ddd;
   border-radius: 40px;
@@ -234,8 +218,6 @@ header::before {
   border-radius: 50%;
   object-fit: cover;
 }
-
-/* ---------- ガイド ---------- */
 
 .guide {
   width: 90%;
@@ -298,8 +280,6 @@ header::before {
 .detail-btn:hover {
   background: #8f8f8f;
 }
-
-/* 環境づくり */
 
 .environment {
   width: 90%;
@@ -372,10 +352,8 @@ header::before {
   position: fixed;
   right: 60px;
   bottom: 1px;
-
   width: 100px;
-  /* 犬と同じ幅 */
-  position: fixed;
+ position: fixed;
 }
 
 .dog {
@@ -416,10 +394,8 @@ header::before {
   left: 0;
   width: 100%;
   height: 100%;
-
   background: #f7f5de;
-
-  display: flex;
+ display: flex;
   justify-content: center;
   align-items: center;
   transition: opacity 0.3s ease;
@@ -440,9 +416,7 @@ header::before {
 .loading-video {
   width: 220px;
   height: 220px;
-
   object-fit: cover;
-
   border-radius: 50%;
 }
 
