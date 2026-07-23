@@ -20,43 +20,32 @@ body {
 
 .circle-bg {
   position: absolute;
-
   width: 35vw;
   height: 35vw;
-
   top: -10vw;
   right: -8vw;
-
   background: #f7f5de;
   border-radius: 50%;
-
   overflow: hidden;
   z-index: 1;
 }
 
 .header-image {
   position: absolute;
-
   width: 30vw;
   height: 30vw;
-
   top: 3vw;
   right: 3vw;
-
   object-fit: contain;
-
   z-index: 2;
 }
 
-/* 環境づくり */
 .safe-list {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 50px;
-
   width: 90%;
   max-width: 1200px;
-
   margin: 0 auto;
 }
 
@@ -100,7 +89,6 @@ body {
   object-fit: contain;
 }
 
-/* 環境づくり */
 
 .danger-list {
   display: grid;
@@ -148,7 +136,6 @@ body {
 .photo img {
   width: 140%;
   height: 140%;
-
   object-fit: contain;
 }
 
@@ -163,10 +150,8 @@ body {
   width: 70%;
   max-width: 1000px;
   aspect-ratio: 16 / 9;
-
   overflow: hidden;
   border-radius: 20px;
-
   margin: 0 auto 60px;
 }
 
@@ -177,11 +162,8 @@ body {
 .environment-image {
   width: 100%;
   height: calc(100% + 70px);
-
   object-fit: cover;
-
   transform: translateY(-70px);
-
   display: block;
 }
 
@@ -269,13 +251,11 @@ body {
   }
 }
 
-/* 吹き出し*/
+
 .speech {
   position: absolute;
   right: 120px;
-  /* 犬の左側へ移動 */
   bottom: 30px;
-
   background: #ffffff;
   color: #555;
   padding: 12px 18px;
@@ -283,9 +263,7 @@ body {
   text-decoration: none;
   font-weight: bold;
   white-space: nowrap;
-
   box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
-
   animation: float 2s ease-in-out infinite;
   transition:
     background 0.3s,
