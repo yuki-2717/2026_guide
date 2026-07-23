@@ -1,0 +1,258 @@
+body {
+  margin-left: 10%;
+  overflow-x: hidden;
+  font-family: "Zen Maru Gothic", sans-serif;
+  font-style: normal;
+  padding-bottom: 100px;
+  margin: 0;
+  background: #f7f5de;
+}
+
+.page-header {
+  background: #ffffff;
+  position: relative;
+  padding: 40px 20px 100px;
+}
+
+.page-header h1 {
+  position: relative;
+  z-index: 2;
+  font-size: 300%;
+  margin-left: 10%;
+}
+
+.toy {
+  margin-left: 5%;
+}
+
+.intro {
+  padding: 0 20px 40px;
+}
+
+.circle-bg {
+  position: absolute;
+  width: 25vw;
+  height: 25vw;
+  top: -7.5vw;
+  right: -3.5vw;
+  background: #f7f5de;
+  border-radius: 50%;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.header-image {
+  position: absolute;
+  width: 20vw;
+  height: 20vw;
+  top: 5.5vw;
+  right: 1.5vw;
+  object-fit: contain;
+  z-index: 2;
+}
+
+.recipe {
+  padding: 20px;
+}
+
+.circle {
+  position: absolute;
+  width: 50vw;
+  height: 50vw;
+
+  top: -12vw;
+  right: -15vw;
+
+  border-radius: 50%;
+  object-fit: contain;
+  /* 画像全体を表示 */
+  z-index: 1;
+}
+
+.toggle-btn {
+  margin-top: 10px;
+
+  background: none;
+  border: none;
+
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.play-list {
+  display: grid;
+
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  gap: 40px;
+
+  width: 90%;
+  margin: 60px auto;
+
+  align-items: start;
+  /* 追加 */
+}
+
+.play-item {
+  align-self: start;
+  background: #ffffff;
+
+  width: auto;
+
+  padding: 30px 20px;
+
+  border-radius: 25px;
+
+  text-align: center;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+
+  transition: transform 0.3s ease;
+
+  height: auto;
+}
+
+.play-item:hover {
+  transform: translateY(-10px);
+}
+
+.detail {
+  display: none;
+
+  margin-top: 15px;
+  padding: 15px;
+
+  background: #f7f5de;
+  border-radius: 15px;
+
+  line-height: 1.8;
+  text-align: left;
+}
+
+.detail.show {
+  display: block;
+}
+
+.photo {
+  width: 80%;
+  max-width: 150px;
+  aspect-ratio: 1 / 1;
+
+  display: block;
+  margin: 0 auto;
+
+  border-radius: 50%;
+
+  background: #ffffff;
+
+  object-fit: cover;
+
+  transition: transform 0.3s ease;
+
+  overflow: hidden;
+}
+
+/*フッター*/
+
+.footer {
+  position: fixed;
+  right: 20px;
+  bottom: 50px;
+  width: 100%;
+  z-index: 1000;
+}
+
+.footer img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.dog-footer {
+  position: fixed;
+  right: 60px;
+  bottom: 1px;
+
+  width: 100px;
+}
+
+.dog {
+  width: 100px;
+}
+
+.tail {
+  position: absolute;
+  width: 100px;
+  left: 1%;
+  bottom: 10%;
+  transform-origin: 50% 80%;
+}
+
+.tail.wagging {
+  animation: wag 0.5s ease-in-out infinite;
+}
+
+@keyframes wag {
+  0% {
+    transform: rotate(-10deg);
+  }
+
+  50% {
+    transform: rotate(10deg);
+  }
+
+  100% {
+    transform: rotate(-10deg);
+  }
+}
+
+/* 吹き出し*/
+.speech {
+  position: absolute;
+  right: 120px;
+  /* 犬の左側へ移動 */
+  bottom: 30px;
+
+  background: #ffffff;
+  color: #555;
+  padding: 12px 18px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  white-space: nowrap;
+
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+
+  animation: float 2s ease-in-out infinite;
+  transition:
+    background 0.3s,
+    transform 0.3s;
+}
+
+.speech:hover {
+  background: #fdf5dd;
+}
+
+.speech::after {
+  content: "";
+  position: absolute;
+
+  right: -10px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  border-width: 8px 0 8px 10px;
+  border-style: solid;
+  border-color: transparent transparent transparent #fff;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}

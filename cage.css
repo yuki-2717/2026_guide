@@ -1,0 +1,321 @@
+body {
+  overflow-x: hidden;
+  font-family: "Zen Maru Gothic", sans-serif;
+  font-style: normal;
+  background: #f7f5de;
+  padding-bottom: 100px;
+  margin: 0;
+}
+
+.page-header {
+  background: #ffffff;
+  position: relative;
+  padding: 40px 20px 100px;
+}
+
+.page-header h1 {
+  position: relative;
+  z-index: 2;
+}
+
+.circle-bg {
+  position: absolute;
+
+  width: 35vw;
+  height: 35vw;
+
+  top: -10vw;
+  right: -8vw;
+
+  background: #f7f5de;
+  border-radius: 50%;
+
+  overflow: hidden;
+  z-index: 1;
+}
+
+.header-image {
+  position: absolute;
+
+  width: 30vw;
+  height: 30vw;
+
+  top: 3vw;
+  right: 3vw;
+
+  object-fit: contain;
+
+  z-index: 2;
+}
+
+/* 環境づくり */
+.safe-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 50px;
+
+  width: 90%;
+  max-width: 1200px;
+
+  margin: 0 auto;
+}
+
+.safe-item {
+  width: auto;
+  text-align: center;
+}
+
+.safe-item:hover {
+  transform: translateY(-10px);
+  filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.15));
+}
+
+.safe-item:hover .photo {
+  transform: translateY(-10px);
+}
+
+.safe-item p {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.photo {
+  width: 150px;
+  height: 150px;
+  display: block;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: #ffffff;
+  transition: transform 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.photo img {
+  width: 140%;
+  height: 140%;
+
+  object-fit: contain;
+}
+
+/* 環境づくり */
+
+.danger-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.danger-item {
+  text-align: center;
+  width: 250px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.danger-item:hover {
+  transform: translateY(-10px);
+  filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.15));
+}
+
+.photo {
+  width: 150px;
+  height: 150px;
+  display: block;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: #ffffff;
+  transition: transform 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.danger-item:hover .photo {
+  transform: translateY(-10px);
+}
+
+.danger-item p {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.photo img {
+  width: 140%;
+  height: 140%;
+
+  object-fit: contain;
+}
+
+.environment {
+  padding: 20px;
+  width: 70%;
+  max-width: 1200pxs;
+  margin: 120px auto;
+}
+
+.environment-box {
+  width: 70%;
+  max-width: 1000px;
+  aspect-ratio: 16 / 9;
+
+  overflow: hidden;
+  border-radius: 20px;
+
+  margin: 0 auto 60px;
+}
+
+.h3 {
+  font-size: 7%;
+}
+
+.environment-image {
+  width: 100%;
+  height: calc(100% + 70px);
+
+  object-fit: cover;
+
+  transform: translateY(-70px);
+
+  display: block;
+}
+
+.environment-text {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.point {
+  position: relative;
+  padding-left: 35px;
+}
+
+.point::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 14px;
+  height: 14px;
+  border: 3px solid black;
+  border-radius: 50%;
+}
+
+.point h3 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.point p {
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+.footer {
+  position: fixed;
+  right: 20px;
+  bottom: 50px;
+  width: 100%;
+  z-index: 1000;
+}
+
+.footer img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.dog-footer {
+  position: fixed;
+  right: 60px;
+  bottom: 1px;
+
+  width: 100px;
+}
+
+.dog {
+  width: 100px;
+}
+
+.tail {
+  position: absolute;
+  width: 100px;
+  left: 1%;
+  bottom: 10%;
+  transform-origin: 50% 80%;
+}
+
+.tail.wagging {
+  animation: wag 0.5s ease-in-out infinite;
+}
+
+@keyframes wag {
+  0% {
+    transform: rotate(-10deg);
+  }
+
+  50% {
+    transform: rotate(10deg);
+  }
+
+  100% {
+    transform: rotate(-10deg);
+  }
+}
+
+/* 吹き出し*/
+.speech {
+  position: absolute;
+  right: 120px;
+  /* 犬の左側へ移動 */
+  bottom: 30px;
+
+  background: #ffffff;
+  color: #555;
+  padding: 12px 18px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  white-space: nowrap;
+
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+
+  animation: float 2s ease-in-out infinite;
+  transition:
+    background 0.3s,
+    transform 0.3s;
+}
+
+.speech:hover {
+  background: #fdf5dd;
+}
+
+.speech::after {
+  content: "";
+  position: absolute;
+
+  right: -10px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  border-width: 8px 0 8px 10px;
+  border-style: solid;
+  border-color: transparent transparent transparent #fff;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
